@@ -38,7 +38,7 @@
     <tr><td>Hesap</td><td>E-posta adresi, şifre (yalnızca şifrelenmiş özeti saklanır), isteğe bağlı adın</td><td>Kayıt olurken senden</td></tr>
     <tr><td>Bütçe kayıtları</td><td>Harcama ve gelirler (tutar, tarih, kategori, varsa notun), tekrarlı ve taksitli ödemeler, kategori limitleri, tasarruf hedefleri, günlük kayıt durumu</td><td>Uygulamaya girdiklerin</td></tr>
     <tr><td>Kart bilgileri</td><td>Banka adı, karta verdiğin ad, limit, borç, kesim ve son ödeme günleri. Bunların dışında kartla ilgili hiçbir bilgi istenmez.</td><td>Uygulamaya girdiklerin</td></tr>
-    <tr><td>Ekstre yükleme</td><td>Yüklediğin kredi kartı ekstresi (PDF) okunduktan sonra saklanmaz. Saklananlar: eklemeyi onayladığın harcamalar (diğer kayıtların gibi), ekstreden kart eklediysen onayladığın kart bilgileri, ve aynı satır ikinci kez eklenmesin diye işlenen her ekstre satırının kısa bir izi (kart, tarih, tutar ve açıklamanın ilk 40 karakteri)</td><td>Ekstreni yüklediğinde</td></tr>
+    <tr><td>Ekstre ve hesap dökümü yükleme</td><td>Yüklediğin kredi kartı ekstresi ya da banka hesap dökümü (PDF) okunduktan sonra saklanmaz. Saklananlar: eklemeyi onayladığın gelir, harcama ve kart ödemeleri (diğer kayıtların gibi), ekstreden kart eklediysen onayladığın kart bilgileri, istersen hesabının bakiyesi, ve aynı satır ikinci kez eklenmesin diye işlenen her satırın kısa bir izi (kart ya da bankanın adı, tarih, tutar ve açıklamanın ilk 40 karakteri)</td><td>Ekstreni yüklediğinde</td></tr>
     <tr><td>Aile bütçesi</td><td>Hane, üyeler, davet kodları, kişi limitleri; bir üyenin kaydı hanenin diğer üyelerine görünür</td><td>Bir haneye katıldığında</td></tr>
     <tr><td>Bildirim</td><td>Bildirim gönderebilmek için cihazının bildirim jetonu (push token), bildirim tercihlerin</td><td>Bildirim iznini verdiğinde cihazından</td></tr>
     <tr><td>Yapay zekâ kullanımı</td><td>Finny'nin son yorumu ve haftalık yorum/soru sayın (soru ve sohbet içerikleri saklanmaz)</td><td>Yapay zekâ özelliklerini kullandığında</td></tr>
@@ -54,7 +54,7 @@
     <li><strong>Uygulamayı geliştirmek</strong> (yeni kullanıcıların nerede zorlandığını görmek, hataları bulmak): m.5/2-f, meşru menfaat. Kullanım adımları yalnızca toplu sayılar olarak incelenir; kişi kişi bakılmaz, reklam ya da üçüncü taraf analiz aracı kullanılmaz.</li>
     <li><strong>Güvenlik ve kötüye kullanımın önlenmesi</strong> (oturum, davet kodu deneme sınırları): m.5/2-f, meşru menfaat.</li>
     <li><strong>Finny'nin yapay zekâ yorumları ve “Finny'ye sor”</strong>: m.5/1 ve m.9, <strong>açık rızan</strong>. İzin vermezsen bu özellikler çalışmaz, uygulamanın geri kalanı aynen çalışır.</li>
-    <li><strong>Ekstre yükleme</strong> (ekstrendeki harcamaları ve kart bilgilerini okumak, girdiklerinle karşılaştırmak): m.5/1 ve m.9, <strong>açık rızan</strong>; ekstreyi okunmak üzere göndermek için PDF'i kendin seçersin, seçmeden önce nereye gideceği yazılır.</li>
+    <li><strong>Ekstre ve hesap dökümü yükleme</strong> (ekstrendeki ya da hesap hareketlerindeki gelir ve harcamaları, kart bilgilerini okumak, girdiklerinle karşılaştırmak): m.5/1 ve m.9, <strong>açık rızan</strong>; ekstreyi okunmak üzere göndermek için PDF'i kendin seçersin, seçmeden önce nereye gideceği yazılır.</li>
   </ul>
 
   <h2>4. Yapay zekâ (OpenAI)</h2>
@@ -62,13 +62,14 @@
   <p><strong>İsteğe bağlı olarak:</strong> Profil &gt; Güvenlik ve veriler &gt; "Kayıt notlarımı da gönder" seçeneğini açarsan, bu kayıtlara yazdığın notlar da (en fazla 30 karakter, kısaltılarak) gönderilir; böylece Finny kayıtlarını adlarıyla sayabilir. Bu seçenek varsayılan olarak kapalıdır ve istediğin an kapatabilirsin.</p>
   <p><strong>Gönderilmeyenler:</strong> adın, e-postan ve aile üyelerinin adları; yukarıdaki seçeneği açmadıysan kayıtlarına yazdığın notlar da.</p>
   <p><strong>Ekstre yükleme:</strong> Kredi kartı ekstreni yüklediğinde, PDF dosyası okunmak üzere sunucumuz üzerinden OpenAI'ın modeline gönderilir. Model ekstredeki işlem satırlarını (tarih, açıklama, tutar), özet tabloyu ve kartın bilgilerini (kart adı, son ödeme tarihi, limit, asgari ödeme) çıkarır; kart numarasını almaz. Ekstrede adın, adresin ya da kart numaranın bir kısmı yazıyorsa bunlar da dosyanın içinde gider, ama hiçbiri okunup saklanmaz. PDF sunucumuzda saklanmaz; cihazında okumak için alınan geçici kopyası da okunduktan sonra silinir. Ekstrede okunanlar sana gösterilir; senin onayladıkların dışında hiçbir şey eklenmez.</p>
+  <p><strong>Hesap dökümü yükleme:</strong> Banka hesabının hareketlerini (PDF) yüklediğinde dosya aynı şekilde okunmak üzere OpenAI'ın modeline gönderilir. Model her hareketin tarihini, açıklamasını, tutarını ve bakiyesini çıkarır. Dökümde adın, IBAN'ın ve para gönderdiğin ya da aldığın kişilerin adları yazar; bunlar dosyanın içinde gider, IBAN okunmaz, açıklamalar ise yalnızca eklemeyi onayladığın kayıtların notu olarak saklanır. PDF saklanmaz.</p>
   <p>OpenAI, API üzerinden gelen verileri model eğitmek için kullanmaz; kötüye kullanımı izlemek amacıyla en fazla 30 gün tutabilir. İznini Profil &gt; Güvenlik ve veriler &gt; Finny'nin yapay zekâsı'ndan istediğin an geri alabilirsin; geri aldığında yeni veri gönderilmez.</p>
 
   <h2>5. Aktarılan taraflar ve yurt dışına aktarım</h2>
   <p>Verilerin yalnızca uygulamanın çalışması için gereken hizmet sağlayıcılarla, onların hizmeti kapsamında paylaşılır:</p>
   <ul>
     <li><strong>Supabase</strong> (veritabanı, kimlik doğrulama ve sunucu altyapısı): tüm hesap ve bütçe verilerin burada şifreli bağlantıyla ve erişim kurallarıyla korunarak saklanır.</li>
-    <li><strong>OpenAI</strong>: yalnızca açık rızan varsa; 4. maddedeki özet ve (yüklersen) kredi kartı ekstren.</li>
+    <li><strong>OpenAI</strong>: yalnızca açık rızan varsa; 4. maddedeki özet ve (yüklersen) kredi kartı ekstren ya da hesap dökümün.</li>
     <li><strong>Expo</strong> (bildirim iletimi ve uygulama güncellemeleri): bildirim jetonu ve bildirim içeriği.</li>
     <li><strong>Apple ve Google</strong>: uygulama mağazaları, bildirim altyapısı ve (kullanırsan) konuşma tanıma.</li>
   </ul>
