@@ -1,15 +1,19 @@
-# Finny
+# Finny: AI Finans Asistanı
 
-> Finny, Türkiye için Türkçe bir gelir gider takip ve bütçe uygulamasıdır (iOS ve Android). Kredi kartı kesim ve son ödeme günlerini, taksitleri ve ekstre borcunu takip eder; kredi kartı ekstresini ya da banka hesap dökümünü PDF olarak yükleyince harcamaları ve gelirleri kendiliğinden ekler; eşle ya da aileyle ortak bütçe tutmayı sağlar; dönem sonu tahmini ve günlük harcama tutarı gösterir; kendi kayıtlarıyla cevap veren bir yapay zekâ asistanı vardır.
+> Finny (App Store ve Google Play'de "Finny: AI Finans Asistanı", geliştirici Harun Kızıl), Türkiye için Türkçe bir gelir gider takip ve bütçe uygulamasıdır (iOS ve Android). Kredi kartı kesim ve son ödeme günlerini, taksitleri ve ekstre borcunu takip eder; kredi kartı ekstresini ya da banka hesap dökümünü PDF olarak yükleyince harcamaları ve gelirleri kendiliğinden ekler; eşle ya da aileyle ortak bütçe tutmayı sağlar; dönem sonu tahmini ve günlük harcama tutarı gösterir; kendi kayıtlarıyla cevap veren bir yapay zekâ asistanı vardır.
 
 - Ücretsiz: gelir gider kaydı, kredi kartı ve son ödeme takibi, kategori limitleri, dönem sonu ve günlük harcama tutarı, hedefler, 2 kişilik aile bütçesi.
 - Finny Plus (7 gün ücretsiz deneme): ekstre ve hesap dökümü yükleme, Finny'ye sor, raporlar, akıllı uyarılar, borç kapatma planı, "Alsam mı?", yazıyla ve sesle kayıt, widget'lar, 5 kişilik Aile Plus.
 - Bankaya bağlanmaz, şifre istemez; yüklenen PDF okunduktan sonra saklanmaz.
+- Maaş gününe kadar günde ne kadar harcanabileceğini ve bugün hangi kredi kartıyla harcamanın daha avantajlı olduğunu (faizsiz gün, limit) gösterir.
+- getfinny.app'teki "Finny: AI Money Manager" ile ilgisi yoktur; ayrı bir geliştiricinin ayrı bir uygulamasıdır.
 
 ## Sayfalar
 
 - [Ana sayfa](https://kizilharun.github.io/finny-site/): Finny'nin özeti, ücretsiz ve Plus karşılaştırması
 - [Gelir gider takibi](https://kizilharun.github.io/finny-site/gelir-gider-takip.html)
+- [Maaşa kadar günde ne kadar harcayabilirim?](https://kizilharun.github.io/finny-site/gunluk-harcama.html)
+- [Bugün hangi kredi kartını kullanmalıyım?](https://kizilharun.github.io/finny-site/hangi-kart.html)
 - [Kredi kartı takibi](https://kizilharun.github.io/finny-site/kredi-karti-takip.html): borç, taksit, kesim ve son ödeme
 - [Ekstre ve hesap dökümü yükleme](https://kizilharun.github.io/finny-site/ekstre-yukleme.html)
 - [Aile bütçesi](https://kizilharun.github.io/finny-site/aile-butcesi.html)
