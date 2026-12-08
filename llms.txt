@@ -1,0 +1,22 @@
+# Finny
+
+> Finny, Türkiye için Türkçe bir gelir gider takip ve bütçe uygulamasıdır (iOS ve Android). Kredi kartı kesim ve son ödeme günlerini, taksitleri ve ekstre borcunu takip eder; kredi kartı ekstresini ya da banka hesap dökümünü PDF olarak yükleyince harcamaları ve gelirleri kendiliğinden ekler; eşle ya da aileyle ortak bütçe tutmayı sağlar; dönem sonu tahmini ve günlük harcama tutarı gösterir; kendi kayıtlarıyla cevap veren bir yapay zekâ asistanı vardır.
+
+- Ücretsiz: gelir gider kaydı, kredi kartı ve son ödeme takibi, kategori limitleri, dönem sonu ve günlük harcama tutarı, hedefler, 2 kişilik aile bütçesi.
+- Finny Plus (7 gün ücretsiz deneme): ekstre ve hesap dökümü yükleme, Finny'ye sor, raporlar, akıllı uyarılar, borç kapatma planı, "Alsam mı?", yazıyla ve sesle kayıt, widget'lar, 5 kişilik Aile Plus.
+- Bankaya bağlanmaz, şifre istemez; yüklenen PDF okunduktan sonra saklanmaz.
+
+## Sayfalar
+
+- [Ana sayfa](https://kizilharun.github.io/finny-site/): Finny'nin özeti, ücretsiz ve Plus karşılaştırması
+- [Gelir gider takibi](https://kizilharun.github.io/finny-site/gelir-gider-takip.html)
+- [Kredi kartı takibi](https://kizilharun.github.io/finny-site/kredi-karti-takip.html): borç, taksit, kesim ve son ödeme
+- [Ekstre ve hesap dökümü yükleme](https://kizilharun.github.io/finny-site/ekstre-yukleme.html)
+- [Aile bütçesi](https://kizilharun.github.io/finny-site/aile-butcesi.html)
+- [Sık sorulan sorular](https://kizilharun.github.io/finny-site/sss.html)
+- [Gizlilik politikası](https://kizilharun.github.io/finny-site/gizlilik.html)
+
+## İndir
+
+- App Store: https://apps.apple.com/tr/app/finny-ai-finans-asistan%C4%B1/id6817494084
+- Google Play: https://play.google.com/store/apps/details?id=com.kizilharun.finansasistani
